@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+     <link rel="stylesheet"
+          href="{{ url_for('static', filename='result.css') }}">
+
+</head>
+<body>
+
+<h2>Search Results</h2>
+
+{% for gene in results %}
+
+    <h3>{{ gene.name }}</h3>
+    <p>{{ gene.description }}</p>
+    <p>Organism: {{ gene.organism }}</p>
+
+    <hr>
+
+{% endfor %}
+
+</body>
+</html>
